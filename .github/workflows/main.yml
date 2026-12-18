@@ -1,1 +1,12 @@
-لسه فاضي
+on:
+  schedule:
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+
+jobs:
+  competition:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Start Competition
+        run: echo "Competition workflow started successfully"
